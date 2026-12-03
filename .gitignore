@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# 本地实验报告、排版模板与临时评测产物
+main.typ
+main.pdf
+main.txt
+ref.bib
+template.typ
+pages/
+styles/
+utils/
+assets/
+results.json
+rollout_data.npz
+共识文档.md
